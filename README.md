@@ -8,7 +8,7 @@
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](https://python.org)
 [![Instituição](https://img.shields.io/badge/Inicia%C3%A7%C3%A3o%20Cient%C3%ADfica-OBIA%20%2F%20UFPR-004587)](https://www.ufpr.br)
 [![Área](https://img.shields.io/badge/%C3%81rea-NLP%20%7C%20Web%20Scraping%20%7C%20Embeddings-purple)](#)
-[![Status](https://img.shields.io/badge/Status-PIBIC%20Ativo-brightgreen)](#)
+[![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo%20(Ago%2F2025%20%E2%80%93%20Ago%2F2026)-success)](#)
 
 </div>
 
@@ -16,9 +16,11 @@
 
 ## 📌 Contexto da Pesquisa
 
-Este projeto integra as pesquisas de Iniciação Científica (PIBIC) vinculadas ao **Observatório Brasileiro de Inteligência Artificial (OBIA)** da **Universidade Federal do Paraná (UFPR)**.
+Este projeto integrou as pesquisas de Iniciação Científica (PIBIC, Ago/2025 – Ago/2026) vinculadas ao **Observatório Brasileiro de Inteligência Artificial (OBIA)** da **Universidade Federal do Paraná (UFPR)**.
 
-O objetivo da pesquisa é projetar pipelines computacionais para **coleta, limpeza, segmentação e rotulagem estruturada de textos literários clássicos** em domínio público, criando um corpus robusto para avaliação (*benchmarking*) de modelos contemporâneos de **embeddings textuais** e representações semânticas.
+O objetivo da pesquisa foi projetar pipelines computacionais para **coleta, limpeza, segmentação e rotulagem estruturada de textos literários clássicos** em domínio público, criando um corpus para avaliação (*benchmarking*) de modelos de **embeddings textuais** e representações semânticas em Língua Portuguesa.
+
+* **Publicação científica relacionada (2025):** *Bancos Vetoriais e Modelos de Embedding: Avaliação comparativa de desempenho na recuperação semântica em Língua Portuguesa* — DOI: [`10.33448/rsd-v14i10.49768`](https://doi.org/10.33448/rsd-v14i10.49768).
 
 ---
 
@@ -52,15 +54,15 @@ flowchart LR
 
 - **Scraping Resiliente:** Tratamento de requisições, headers personalizados e paginação em bases de literatura aberta.
 - **NLP e Higienização Avançada:** Remoção automática de prefácios, avisos de direitos autorais do Gutenberg, caracteres espúrios e normalização de quebras de linha poéticas.
-- **Auditoria de Qualidade:** O script `verify_corpus.py` avalia métricas estatísticas (vocabulário único, distribuição de tamanho de estrofes e dispersão de classes).
+- **Auditoria de Qualidade:** O script `verify_corpus.py` avaliou métricas estatísticas (vocabulário único, distribuição de tamanho de estrofes e dispersão de classes).
 
 ---
 
 ## 🚀 Como Executar
 
 ```bash
-git clone https://github.com/brunomarafiga/extracao_poemas.git
-cd extracao_poemas
+git clone https://github.com/brunomarafiga/corpus-literario-ia.git
+cd corpus-literario-ia
 pip install requests beautifulsoup4 pandas
 ```
 
@@ -77,5 +79,5 @@ pip install requests beautifulsoup4 pandas
 
 <div align="center">
 Desenvolvido por <strong>Bruno Marafiga</strong><br>
-Pesquisador PIBIC • Observatório Brasileiro de Inteligência Artificial (OBIA / UFPR)
+Pesquisador PIBIC (2025–2026) • Observatório Brasileiro de Inteligência Artificial (OBIA / UFPR)
 </div>
